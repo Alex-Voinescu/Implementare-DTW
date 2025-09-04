@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset = "UTF-8"><meta name = "viewport" content = "width=device-width, initial-scale=1.0"><title>Prezentare DTW</title>
+<link rel='stylesheet' href='HTMLgenerator.css'>
+</head>
+<body>
+<h1>Prezentare algoritm Dynamic Time Warping (DTW)</h1>
+<p>Dynamic Time Warping (DTW) este un algoritm utilizat pentru 
+a masura similaritatea intre doua secvente temporale care pot varia in lungime 
+sau pot avea variatii temporale. Acesta cauta cea mai buna aliniere intre doua secvente. </p>
+<p>Mai jos sunt pasii urmati pentru a putea implementa un astfel de algoritm: </p>
+<h2>Date de intrare:</h2> 
+<p>Se dau doua secvente de lungimi arbirar alese, date prin coordonatele punctelor in sistemul xOy 
+<div class="secvente-container">
+<div class="secventa">
+<h2>Secventa 1</h2>
+<table class="secventa1">
+<tr><th>Index</th><th>X</th><th>Y</th></tr>
+<tr><td>1</td><td>2</td><td>5</td></tr>
+<tr><td>2</td><td>4</td><td>4</td></tr>
+<tr><td>3</td><td>6</td><td>3</td></tr>
+<tr><td>4</td><td>8</td><td>6</td></tr>
+<tr><td>5</td><td>10</td><td>8</td></tr>
+</table>
+</div>
+<div class="secventa">
+<h2>Secventa 2</h2>
+<table class="secventa2">
+<tr><th>Index</th><th>X</th><th>Y</th></tr>
+<tr><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>2</td><td>3</td><td>6</td></tr>
+<tr><td>3</td><td>5</td><td>2</td></tr>
+<tr><td>4</td><td>7</td><td>3</td></tr>
+<tr><td>5</td><td>9</td><td>7</td></tr>
+<tr><td>6</td><td>11</td><td>9</td></tr>
+<tr><td>7</td><td>13</td><td>11</td></tr>
+</table>
+</div>
+</div>
+<h1>Matricea Distantelor</h1>
+<table>
+  <tr>
+    <td>1.41</td>
+    <td>1.41</td>
+    <td>4.24</td>
+    <td>5.39</td>
+    <td>7.28</td>
+    <td>9.85</td>
+    <td>12.53</td>
+  </tr>
+  <tr>
+    <td>3.00</td>
+    <td>2.24</td>
+    <td>2.24</td>
+    <td>3.16</td>
+    <td>5.83</td>
+    <td>8.60</td>
+    <td>11.40</td>
+  </tr>
+  <tr>
+    <td>5.10</td>
+    <td>4.24</td>
+    <td>1.41</td>
+    <td>1.00</td>
+    <td>5.00</td>
+    <td>7.81</td>
+    <td>10.63</td>
+  </tr>
+  <tr>
+    <td>7.28</td>
+    <td>5.00</td>
+    <td>5.00</td>
+    <td>3.16</td>
+    <td>1.41</td>
+    <td>4.24</td>
+    <td>7.07</td>
+  </tr>
+  <tr>
+    <td>9.85</td>
+    <td>7.28</td>
+    <td>7.81</td>
+    <td>5.83</td>
+    <td>1.41</td>
+    <td>1.41</td>
+    <td>4.24</td>
+  </tr>
+</table>
+<p>Aceasta matrice contine distantele brute punct-cu-punct, folosind distanta Euclidiana</p>
+<p>Scop: este utilizata pentru a crea matricea costurilor 
+<h1>Matricea Costurilor</h1>
+<table>
+  <tr>
+    <td>1.41</td>
+    <td>2.83</td>
+    <td>7.07</td>
+    <td>12.46</td>
+    <td>19.74</td>
+    <td>29.59</td>
+    <td>42.12</td>
+  </tr>
+  <tr>
+    <td>4.41</td>
+    <td>3.65</td>
+    <td>5.06</td>
+    <td>8.23</td>
+    <td>14.06</td>
+    <td>22.66</td>
+    <td>34.06</td>
+  </tr>
+  <tr>
+    <td>9.51</td>
+    <td>7.89</td>
+    <td>5.06</td>
+    <td>6.06</td>
+    <td>11.06</td>
+    <td>18.87</td>
+    <td>29.50</td>
+  </tr>
+  <tr>
+    <td>16.79</td>
+    <td>12.89</td>
+    <td>10.06</td>
+    <td>8.23</td>
+    <td>7.48</td>
+    <td>11.72</td>
+    <td>18.79</td>
+  </tr>
+  <tr>
+    <td>26.64</td>
+    <td>20.17</td>
+    <td>17.87</td>
+    <td>14.06</td>
+    <td>8.89</td>
+    <td>8.89</td>
+    <td>13.14</td>
+  </tr>
+</table>
+<p>Scop: Crearea matricei de cost in care fiecare element reprezinta costul minim 
+pentru a ajunge la un punct(i, j) al secventelor.Se foloseste recurenta pentru a gasi cel mai 
+mic cost pentru fiecare pozitie. 
+<h1>Traseul optim de aliniere a celor 2 secvente</h1>
+<table>
+  <tr>
+    <td class='path'>1.41</td>
+    <td>2.83</td>
+    <td>7.07</td>
+    <td>12.46</td>
+    <td>19.74</td>
+    <td>29.59</td>
+    <td>42.12</td>
+  </tr>
+  <tr>
+    <td>4.41</td>
+    <td class='path'>3.65</td>
+    <td>5.06</td>
+    <td>8.23</td>
+    <td>14.06</td>
+    <td>22.66</td>
+    <td>34.06</td>
+  </tr>
+  <tr>
+    <td>9.51</td>
+    <td>7.89</td>
+    <td class='path'>5.06</td>
+    <td class='path'>6.06</td>
+    <td>11.06</td>
+    <td>18.87</td>
+    <td>29.50</td>
+  </tr>
+  <tr>
+    <td>16.79</td>
+    <td>12.89</td>
+    <td>10.06</td>
+    <td>8.23</td>
+    <td class='path'>7.48</td>
+    <td>11.72</td>
+    <td>18.79</td>
+  </tr>
+  <tr>
+    <td>26.64</td>
+    <td>20.17</td>
+    <td>17.87</td>
+    <td>14.06</td>
+    <td>8.89</td>
+    <td class='path'>8.89</td>
+    <td class='path'>13.14</td>
+  </tr>
+</table>
+<p>Elementele evidentiate apartin traseului optim calculat pe matricea costurilor.</p>
+<p>Elementul de pe ultima linie si ultima coloana reprezinta 
+costul minim pentru aliniearea celor doua secvente: 13.14</p> 
+<p>Cu observatia ca daca avem:</p> 
+<p>1.Deplasare pe verticala => Stergere</p> 
+<p>2.Deplasare pe orizontala => Inserare</p> 
+<p>3.Deplasare pe diagonala => Potrivire</p> 
+</body>
+</html>

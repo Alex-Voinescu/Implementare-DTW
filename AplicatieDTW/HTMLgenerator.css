@@ -1,0 +1,72 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1{
+    text-align: center;
+    color: black;
+}
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    padding-bottom:1vh;
+}
+p {
+    font-size: 3vh;
+    margin: 5px 5px 5px 5px;
+    text-align: center;
+    padding-bottom: 5px;
+}
+table {
+    width: 50%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+td{
+    padding: 3vh;
+    background-color: lightblue;
+    font-size: 3vh;
+}
+
+td.path{
+        background-color: greenyellow;
+        font-weight: bold;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+th {
+    background-color: #f2f2f2;
+    
+}
+.secvente-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.secventa {
+    width: 45%; 
+    text-align: center;
+}
+
+table.secventa1 {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px; 
+}
+
+table.secventa2 {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px; 
+}
+
+
+

@@ -1,18 +1,18 @@
 ﻿  HTMLgenerator.cpp
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\HTMLgenerator.cpp(1,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\HTMLgenerator.cpp(1,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
   Source.cpp
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(1,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(47,41): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(47,28): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(110,60): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(110,47): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(111,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(111,43): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(112,62): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(112,49): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(113,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
-C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\AplicatieDTW\Source.cpp(114,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(1,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(47,41): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(47,28): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(110,60): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(110,47): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(111,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(111,43): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(112,62): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(112,49): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(113,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\AplicatieDTW\Source.cpp(114,30): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
   Generating Code...
-  AplicatieDTW.vcxproj -> C:\Users\alexa\Desktop\Facultate\Anul I\Programare sem I\Programe AF importante\AplicatieDTW\x64\Debug\AplicatieDTW.exe
+  AplicatieDTW.vcxproj -> C:\Users\alexa\Desktop\GitHub Projects\AplicatieDTW\x64\Debug\AplicatieDTW.exe
   'pwsh.exe' is not recognized as an internal or external command,
   operable program or batch file.

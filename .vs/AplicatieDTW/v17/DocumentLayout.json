@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F30BB72-640D-4B3A-9129-EB611F8925B6}|AplicatieDTW\\AplicatieDTW.vcxproj|C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9F30BB72-640D-4B3A-9129-EB611F8925B6}|AplicatieDTW\\AplicatieDTW.vcxproj|solutionrelative:AplicatieDTW\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F30BB72-640D-4B3A-9129-EB611F8925B6}|AplicatieDTW\\AplicatieDTW.vcxproj|C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\fisier.in||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9F30BB72-640D-4B3A-9129-EB611F8925B6}|AplicatieDTW\\AplicatieDTW.vcxproj|solutionrelative:AplicatieDTW\\fisier.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F30BB72-640D-4B3A-9129-EB611F8925B6}|AplicatieDTW\\AplicatieDTW.vcxproj|C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\HTMLgenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9F30BB72-640D-4B3A-9129-EB611F8925B6}|AplicatieDTW\\AplicatieDTW.vcxproj|solutionrelative:AplicatieDTW\\HTMLgenerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\Source.cpp",
+              "RelativeDocumentMoniker": "AplicatieDTW\\Source.cpp",
+              "ToolTip": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\Source.cpp",
+              "RelativeToolTip": "AplicatieDTW\\Source.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-04T08:16:45.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fisier.in",
+              "DocumentMoniker": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\fisier.in",
+              "RelativeDocumentMoniker": "AplicatieDTW\\fisier.in",
+              "ToolTip": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\fisier.in",
+              "RelativeToolTip": "AplicatieDTW\\fisier.in",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-04T08:14:16.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HTMLgenerator.cpp",
+              "DocumentMoniker": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\HTMLgenerator.cpp",
+              "RelativeDocumentMoniker": "AplicatieDTW\\HTMLgenerator.cpp",
+              "ToolTip": "C:\\Users\\alexa\\Desktop\\GitHub Projects\\AplicatieDTW\\AplicatieDTW\\HTMLgenerator.cpp",
+              "RelativeToolTip": "AplicatieDTW\\HTMLgenerator.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-04T08:11:50.779Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
